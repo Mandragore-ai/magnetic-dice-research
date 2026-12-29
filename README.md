@@ -1,4 +1,9 @@
-![Magnetic Dice — Mandragore.ai](magnetic-dice-logo.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mandragore/dessin-blanc.png">
+    <img src="assets/mandragore/dessin.png" width="320" alt="Magnetic Dice — Mandragore.ai">
+  </picture>
+</p>
 
 # Reconnaissance de dés passifs par champ magnétique — état de recherche
 
